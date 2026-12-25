@@ -6,7 +6,7 @@
 
 ## 문서의 문체
 
-대상은 요구, 규칙, 결정을 적는 문서다. `docs/spec`, `docs/domain`, `docs/adr`, `docs/plan`과 이 파일이 대상이다.
+대상은 요구, 규칙, 결정을 적는 문서다. `docs/spec`, `docs/domain`, `docs/adr`, `docs/plan`, `docs/conventions.md`와 이 파일이 대상이다.
 `docs/brainstorming`과 `docs/journal`은 대상이 아니다.
 
 ### 요구의 수준
